@@ -1,15 +1,65 @@
-# Trackwise — Job Application Tracker
+# Trackwise – Job Application Tracker
 
-A beginner-friendly full-stack portfolio project built with React, Node.js, Express and MongoDB.
+## 1. Project Overview
 
-## Features
-- Create, view, edit and delete job applications
-- Track Applied, Interview, Selected and Rejected statuses
-- Search by company or role and filter by status
-- Record application deadlines and interview dates
-- Dashboard statistics and application pipeline
-- Upcoming interview list
+Trackwise is a job application management platform designed to help students and fresh graduates organise, manage, and track their job search journey in one place.
 
+## 2. Problem Statement
+
+Students and fresh graduates apply to multiple companies through different platforms. They often struggle to remember application statuses, interview dates, deadlines, and follow-up actions.
+
+Trackwise aims to solve this problem by providing a centralised dashboard to manage all job applications efficiently.
+
+## 3. Target Users
+
+- Final-year college students
+- Recent graduates
+- Job seekers applying to multiple companies
+
+## 4. Product Goals
+
+- Make job application tracking easier.
+- Help users remember important dates.
+- Provide a clear overview of job search progress.
+- Help users understand their application outcomes.
+
+## 5. Core Features
+
+- Add job applications.
+- Edit and delete applications.
+- Track application statuses.
+- Record interview dates.
+- Record application deadlines.
+- Search and filter applications.
+- Display application statistics.
+
+## 6. Functional Requirements
+
+- Users can add company and job details.
+- Users can update application statuses.
+- Users can record interview and deadline dates.
+- The dashboard displays application statistics.
+- Users can search applications by company and role.
+
+## 7. Success Metrics
+
+- Number of applications added per user.
+- Weekly active users.
+- Percentage of applications with updated statuses.
+- Percentage of users returning weekly.
+- Number of users tracking interviews.
+
+## 8. Future Improvements
+
+- User authentication.
+- Email and calendar reminders.
+- Resume management.
+- Job application recommendations.
+- AI-powered job description matching.
+
+## 9. Project Status
+
+Currently under development.
 ## Requirements
 - Node.js and npm
 - MongoDB Community Server running locally
